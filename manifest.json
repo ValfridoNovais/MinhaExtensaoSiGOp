@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Meu Modificador de Tabela",
+  "version": "1.0",
+  "description": "Altera os cabeçalhos das tabelas na página de estatísticas.",
+  "content_scripts": [
+    {
+      "matches": ["https://intranet.policiamilitar.mg.gov.br/lite/estatisticas/web/*"],
+      "js": ["script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
